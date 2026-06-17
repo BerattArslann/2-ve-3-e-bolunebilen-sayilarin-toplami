@@ -1,0 +1,1 @@
+# 2-ve-3-e-bolunebilen-sayilarin-toplami
